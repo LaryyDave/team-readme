@@ -2,6 +2,7 @@
 
 ## About
 
+This repository is for our branching and merge conflict activity in github.
 FOR COMSCI 2, 9-Potasssium, TO SIR KYLE ENORIO
 
 ## Members 
@@ -18,3 +19,4 @@ Ask us questions through the Issues tab.
 • We want to learn how to navigate through GitHub
 • We want to master our Python skills
 • We want to learn other coding languages soon please
+
