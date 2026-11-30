@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity in github.
+I am Larry Dave M. Valenzuela Jr. Taking the CS3 Class
 
 ## Members 
 
