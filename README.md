@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity in github.
+FOR COMSCI 2, 9-Potasssium, TO SIR KYLE ENORIO
 
 ## Members 
 
