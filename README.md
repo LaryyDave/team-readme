@@ -22,6 +22,6 @@ Ask us questions through the Issues tab.
 
 ## Schedule
 
-Monday - lunch
-Tuesday - ILP & lunch
-Wednesday - lunch
+- Monday - lunch
+- Tuesday - ILP & lunch
+- Wednesday - lunch
