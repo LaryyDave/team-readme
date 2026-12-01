@@ -12,6 +12,11 @@ FOR COMSCI 2, 9-Potasssium, TO SIR KYLE ENORIO
 | Larry Dave M. Valenzuela Jr. | He is Student A | https://github.com/LaryyDave |
 | Torrence M. Visitacion | He is Student B | https://github.com/TorrenceVisitacion |
 
+## Schedule
+| Day | Starting Time | End Time |
+| Monday | 6:00 PM | 10:00Pm |
+| Tuesday | 12:00Am | 1:35AM |
+
 ## Contact
 
 Ask us questions through the Issues tab.
