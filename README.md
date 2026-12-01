@@ -20,3 +20,8 @@ Ask us questions through the Issues tab.
 • We want to master our Python skills
 • We want to learn other coding languages soon please
 
+## Schedule
+
+Monday - lunch
+Tuesday - ILP & lunch
+Wednesday - lunch
