@@ -10,12 +10,7 @@ FOR COMSCI 2, 9-Potasssium, TO SIR KYLE ENORIO
 
 | Name | Role | Github Username |
 | Larry Dave M. Valenzuela Jr. | He is Student A | https://github.com/LaryyDave |
-| Torrence M. Visitacion | He is Student B | https://github.com/TorrenceVisitacion |'
-
-## Tools
-- Laptop
-- Github
-- Gmail
+| Torrence M. Visitacion | He is Student B | https://github.com/TorrenceVisitacion |
 
 ## Contact
 
