@@ -1,5 +1,14 @@
 # NULL
 
+## Table of Contents
+
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
+
 ## About
 
 I am Larry Dave M. Valenzuela Jr. Taking the CS3 Class
